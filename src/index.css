@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@400;600;700;800;900&family=Montserrat:wght@400;600;700;800;900&family=Dancing+Script:wght@400;600;700&display=swap');
+
+/* Local font: Hello Valentica */
+@font-face {
+  font-family: "HelloValentica";
+  src: url("./src/assets/fonts/HelloValentica.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+/* Aileron -> Montserrat */
+.font-aileron {
+  font-family: 'Montserrat', sans-serif;
+}
+
+/* Manrope */
+.font-manrope {
+  font-family: 'Manrope', sans-serif;
+}
+
+/* Hello Valentica */
+.font-hello {
+  font-family: "HelloValentica", cursive;
+}
+
+/* Associate Sans -> Montserrat */
+.font-associate-sans {
+  font-family: 'Montserrat', sans-serif;
+}
+
+/* Choose a Future */
+.font-script {
+  font-family: 'Dancing Script', cursive;
+}
